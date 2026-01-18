@@ -1,0 +1,9 @@
+- [x] Create index.html with login form
+- [x] Create style.css with styling and animations
+- [x] Create script.js with login validation
+- [x] Test the website by opening index.html
+- [x] Add pre-login animation with welcome text, 3D portfolio, and loading bar
+- [x] Update welcome text with 3D colorful effects
+- [x] Make loading bar smaller with cool 3D animation
+- [x] Remove 3D portfolio animation below welcome text
+- [x] Add password show/hide toggle with eye icons

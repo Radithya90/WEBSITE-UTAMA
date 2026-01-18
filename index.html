@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>© WEBSITE PRIVATE 8.11. Dibuat oleh Tim Web Kelas. </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcome-screen" class="welcome-screen">
+        <h1>WELCOME TO WEBSITE UTAMA</h1>
+        <div class="loading-bar">
+            <div id="loading-progress" class="loading-progress"></div>
+            <div id="loading-text">Loading... 0%</div>
+        </div>
+    </div>
+    <div id="login-container" class="container hidden">
+        <h1>LOGIN WEBSITE UTAMA</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="user">User:</label>
+                <input type="text" id="user" name="user" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <div class="password-container">
+                    <input type="password" id="password" name="password" required>
+                    <button type="button" id="togglePassword" class="toggle-btn">👁️</button>
+                </div>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <div id="error" class="error"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
